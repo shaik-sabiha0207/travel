@@ -4,121 +4,201 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel Explorer</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
+
     <style>
         * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
 
-body {
-    line-height: 1.6;
-}
+        body {
+            line-height: 1.6;
+        }
 
-/* Navbar */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #0b3d91;
-    padding: 20px 50px;
-    color: white;
-}
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0b3d91;
+            padding: 20px 50px;
+            color: white;
+            flex-wrap: wrap;
+        }
 
-.logo {
-    font-size: 28px;
-}
+        .logo {
+            font-size: 28px;
+        }
 
-.nav-links {
-    display: flex;
-    list-style: none;
-    gap: 25px;
-}
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
 
-.nav-links a {
-    text-decoration: none;
-    color: white;
-    font-size: 18px;
-}
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
 
-/* Hero Section */
-.hero {
-    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center center/cover;
-    height: 90vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-align: center;
-}
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center center/cover;
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
 
-.hero-content h2 {
-    font-size: 50px;
-    margin-bottom: 15px;
-}
+        .hero-content h2 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
 
-.hero-content p {
-    font-size: 22px;
-    margin-bottom: 20px;
-}
+        .hero-content p {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
 
-.hero-content button {
-    padding: 12px 25px;
-    font-size: 18px;
-    border: none;
-    background-color: #ff9800;
-    color: white;
-    border-radius: 5px;
-    cursor: pointer;
-}
+        .hero-content button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            background-color: #ff9800;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
 
-/* Destinations */
-.destinations {
-    padding: 60px 40px;
-    text-align: center;
-}
+        /* Destinations */
+        .destinations {
+            padding: 60px 40px;
+            text-align: center;
+        }
 
-.destinations h2 {
-    font-size: 36px;
-    margin-bottom: 40px;
-}
+        .destinations h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
 
-.cards {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-}
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
 
-.card {
-    width: 300px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    border-radius: 10px;
-    overflow: hidden;
-}
+        .card {
+            width: 300px;
+            max-width: 100%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+        }
 
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
 
-.card h3 {
-    margin: 15px 0 10px;
-}
+        .card h3 {
+            margin: 15px 0 10px;
+        }
 
-.card p {
-    padding: 0 15px 20px;
-}
+        .card p {
+            padding: 0 15px 20px;
+        }
 
-/* Footer */
-footer {
-    background-color: #0b3d91;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
+        /* Footer */
+        footer {
+            background-color: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Phones */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+                margin-top: 10px;
+            }
+
+            .hero-content h2 {
+                font-size: 32px;
+            }
+
+            .hero-content p {
+                font-size: 18px;
+            }
+
+            .hero-content button {
+                font-size: 16px;
+                padding: 10px 20px;
+            }
+
+            .destinations {
+                padding: 40px 20px;
+            }
+
+            .destinations h2 {
+                font-size: 28px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+
+        /* Tablets */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .hero-content h2 {
+                font-size: 42px;
+            }
+
+            .hero-content p {
+                font-size: 20px;
+            }
+
+            .card {
+                width: 45%;
+            }
+        }
+
+        /* Large Screens / TV */
+        @media (min-width: 1440px) {
+            .hero-content h2 {
+                font-size: 70px;
+            }
+
+            .hero-content p {
+                font-size: 28px;
+            }
+
+            .navbar {
+                padding: 30px 80px;
+            }
+
+            .card {
+                width: 350px;
+            }
+        }
     </style>
 </head>
 <body>
